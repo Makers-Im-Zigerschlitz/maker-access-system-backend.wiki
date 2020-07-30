@@ -1,0 +1,1 @@
+This is the documentation of the backend API. It helps you to integrate third-party systems.
