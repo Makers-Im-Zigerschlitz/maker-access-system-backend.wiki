@@ -12,10 +12,10 @@ Parameters:
 * password
 
 ### `GET /auth/me`
-_Get Infotmation about currently authorized user_
+_Get information about currently authorized user_
 
 
-### `POST /me/setpass`
+### `POST /auth/me/setpass`
 _Set new password for currently logged in user_
 
 Parameters:
